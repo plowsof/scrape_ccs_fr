@@ -13,8 +13,8 @@ Overfunding given to proposor: (one off)
 
 ---
 
-Total CCS2 overfunding: 288.719332928829    
-Last Updated: 2026-12-09    
+Total CCS2 overfunding: 288.741290137536    
+Last Updated: 2026-12-10    
 | Amount | Title | Address | atomic units |
 | --- | --- | --- | --- |
 | 120.005963392938 | jeffro256 full-time development 2026Q2 | 8A3XUwfFeCJFTLTCsA8RgVdT9VQw6NBRxjPg6w2izFuyAhAdak25xtpctYPtVtuFboatxfvZqzbsjF7bf375CNjYHVQs6cC | 120005963392938 |
@@ -76,6 +76,7 @@ Last Updated: 2026-12-09
 | 0.025267101193 | Monero Python Maintenance | 89XTocU8C4Zbe739Ra9ykj1zmMS18BuAh9nKEFWLG5Ei7yfZWHLvzxEGRjWBDn6arRN4qdL94QFUAhcB9n1hnNYH8CE466J | 25267101193 |
 | 0.023100002649 | plowsof - CCS Coordinator + QATS | 82uzzStRH2ZKXcZfFHnGARVpgah3F3o6S5FszyhLaWbpMQ8NrGrXtaYWnDtSDcgufKK9sdpNv7ahkb5MQ2sKe6EG1b3ouhm | 23100002649 |
 | 0.023088285361 | emsczkp research Bulletproofs* | 8AMqfTL6Z9ATgEZUG2WU3BfJs1iJ5kB18WabirCBL2ws1jvnn2mSy4pURyiMW2R3dzUuDGxo2tysmQDPpL2YffWRSUCghD1 | 23088285361 |
+| 0.021957208707 | redsh4de CCS Frontend Astro Rewrite | 87ru7XA2DjBZdWaX5ZkqWLCUmxrxJZpudPiYD7mszcoQ1uzSHBVLu92DNF7XQf48sBe5jLDBDoA9B53M8fu9w3Du5F9aefz | 21957208707 |
 | 0.021618405295 | selsta full-time monero development (3 months) (21) | 84AHbX2dfCFCYGHfWFNxzii5sbMkUPiV5gUR799T4eSZCwHYgcBjARAUqcmMGtcbRoPBGoW2yHn9zfe1vH9pDVqtEFVvnaG | 21618405295 |
 | 0.02 | acx part-time work on Monfluo (3 months) | 87mMkqBN3qs1V1mL292Wowe1otymh9vX7YDE4DnhWKu6ThYUgsW9bJGDpDTGLjjd6x8mGGzAhnoSaGqZJA27PxZsCxW8k8S | 20000000000 |
 | 0.01851912 | 0xfffc part-time C++ development (3 months, February, March, April, 2024) | 85twxB2uGWZZcPUfZPN7Bj9xUgKM6TGVkDkUADHkssJLBermhsRBQ53eG9vArWwsmNEfrbkBsBjybMwdbontWZJSLiUDDSD | 18519120000 |

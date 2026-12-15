@@ -13,8 +13,8 @@ Overfunding given to proposor: (one off)
 
 ---
 
-Total CCS2 overfunding: 288.741290137536    
-Last Updated: 2026-12-14    
+Total CCS2 overfunding: 288.741883076593    
+Last Updated: 2026-12-15    
 | Amount | Title | Address | atomic units |
 | --- | --- | --- | --- |
 | 120.005963392938 | jeffro256 full-time development 2026Q2 | 8A3XUwfFeCJFTLTCsA8RgVdT9VQw6NBRxjPg6w2izFuyAhAdak25xtpctYPtVtuFboatxfvZqzbsjF7bf375CNjYHVQs6cC | 120005963392938 |
@@ -111,5 +111,6 @@ Last Updated: 2026-12-14
 | 0.002 | acx part-time work on Monfluo 2026Q1 | 8BhA3VPaq4E1BakWw9ySU11gJ6Qd99DGxR9akXvGY6PuTimWZLfe2v11iJdsVxS7qSUwHMkzPa4moiWgyiE9V1i6Gdrwvrt | 2000000000 |
 | 0.001675431325 | jeffro256 full-time development 2024Q4 | 84uD33cYvZ6hM5ufbt19svRV46LRvMJ1rLQEGeBkCPQ9DgUnZUgoNg99Apki3WoCSJAcEMSDkdBF5fNbHrdXq45wGLSHiMN | 1675431325 |
 | 0.000824864166 | Getmonero.org Redesign Implementation | 861F3Czb9xuLAQMHoSuMTG5pxgT9paHQti3DA6XM8q6wRBKgpUgucs8AGz4oGXARc5TYQEM9gsiko51RnduPzDKe59fREHM | 824864166 |
+| 0.000592939057 | j-berman part-time development (3 months) | 82coRSP27Vcdbm8dBFyXuN3pQoftxvPf2cqnjoyFfqbgZZS1H73zGYeSkTZPqK6E7NimmzAi9LNVeUjm8nALwXJM3MSwucx | 592939057 |
 | 0.000452643275 | BTCPay Server Monero Plugin | 83Lb4KKaz7dN5F3zSWZGbJZmEsHNQEC1rJt4ZHXWCaHmgW3QqznXTssQrGai76uWwvS7Pw5SG12FDJRxuZs9g4CNNUZJyzi | 452643275 |
 | 0.00008139837 | selsta full-time monero development (3 months) (22) | 843BdyFgkQ1AN3UQVWJztV8wiKJQfJjLWBFaH8LjRsRgXCs1eRs1sB8BCMQGvV4PEqDGM4gXaRCyeKE2ZHu8EieP7Yh8swj | 81398370 |

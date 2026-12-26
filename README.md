@@ -13,8 +13,8 @@ Overfunding given to proposor: (one off)
 
 ---
 
-Total CCS2 overfunding: 288.741989727648    
-Last Updated: 2026-12-25    
+Total CCS2 overfunding: 288.751160697211    
+Last Updated: 2026-12-26    
 | Amount | Title | Address | atomic units |
 | --- | --- | --- | --- |
 | 120.005963392938 | jeffro256 full-time development 2026Q2 | 8A3XUwfFeCJFTLTCsA8RgVdT9VQw6NBRxjPg6w2izFuyAhAdak25xtpctYPtVtuFboatxfvZqzbsjF7bf375CNjYHVQs6cC | 120005963392938 |
@@ -97,6 +97,7 @@ Last Updated: 2026-12-25
 | 0.00993864 | acx part-time work on Monfluo 2026Q2 | 8BpGV2iqufEgp6ZvHybAg8MrpsFy368ZYVpHFhbn5fQqQGJGV2SxHWCfApEGR5W62hSnvQKyrqDdCQANuNrXqAeiFaXp2BF | 9938640000 |
 | 0.0087 | jeffro256 full-time development 2024Q2 | 8AztXUywntKeEbkEjvqDLt6pEpLiPwgGc4umjiMuAujsEdH3dSUoKJxaJDbNJqmsevZAUbSmR658YUydYYinRnsQJRCYBTA | 8700000000 |
 | 0.008121297245 | jeffro256 full-time development 2026Q1 | 82Z16LibhTaNQiMamBymmEhyrc27eCMmFfUQm9XSK7ST4CrJxuMsxpMTQqZa5ugMQQZTk1KiHg4haev3dfxYigcPTwbcYBw | 8121297245 |
+| 0.007670969563 | acx part-time work on Monfluo 2026Q4 | 85CeGJuRYHccc83Eb4KLE7NPvbJnLDRDiCvDzaimH2MdXRAzuJwPKvf3uNTRqgcpsAiSqVWteZfE7M2MgPTvCcL12qqDTzQ | 7670969563 |
 | 0.007143554586 | v1docq47 - monero konferenco 2025 voice-over and working on xmr.ru | 84CSZ4woSSShNaWqiPtPXif7eHkB6NLtvQJs1u5an43r31UQGUJNYjz8CUg6FtQ6qreficXRzuEPqYHqjD2i15c2Tq2eTPD | 7143554586 |
 | 0.00690017905 | plowsof CCS Coordinator | 83X8oZmX78WHeq9YD8sziWFmz1RUKS73C8Cxdxcn4pnjNu62jAkjr1ThkSMhahhpezbcCd2yriVV9jHv5dzr4YnYUuBnoRo | 6900179050 |
 | 0.006462579375 | vtnerd Full-time 2026 Q2 | 8BGHwam9rEcViJ7R4QoYHGUHApZN3C5A8hnqgCKuS8uLe1rPe65sDDwJNeTknDUUcz7mmg6MSaL3xgvxc8dxoEN5Rp9Mm4r | 6462579375 |
@@ -108,9 +109,9 @@ Last Updated: 2026-12-25
 | 0.003425252778 | acx part-time work on Monfluo 2025Q3 | 852wgaEvpYLEGzjUEpAt5d8tLf5M2yCP9CYp3wgFzyDzWbv65oyRdkqZkyWTieJsHj3FeEGVAei6rQp2LKriP4bmHEVfuyf | 3425252778 |
 | 0.002957649086 | tobtoht full-time feather + core development (3 months) | 87uqBwMSGq69L3WAxjvhXdDkCyhcjbKqWf4x918FQZRaMjoKBu2ouwj2gKcW8AYPruGnCdNhYSkPLVo63XmwE2EGJ1cfvte | 2957649086 |
 | 0.002684414973 | selsta part-time monero development (3 months) | 865KwN9fsXs3ZMVzisLxyvL8FsJzrikiDNNPz8xYi2oLdaLunfdjcwHASAUCXz15f6YehuZGD6MQybwTD7sxDtxn3DhuDrU | 2684414973 |
+| 0.002199590112 | j-berman part-time development (3 months) | 82coRSP27Vcdbm8dBFyXuN3pQoftxvPf2cqnjoyFfqbgZZS1H73zGYeSkTZPqK6E7NimmzAi9LNVeUjm8nALwXJM3MSwucx | 2199590112 |
 | 0.002 | acx part-time work on Monfluo 2026Q1 | 8BhA3VPaq4E1BakWw9ySU11gJ6Qd99DGxR9akXvGY6PuTimWZLfe2v11iJdsVxS7qSUwHMkzPa4moiWgyiE9V1i6Gdrwvrt | 2000000000 |
 | 0.001675431325 | jeffro256 full-time development 2024Q4 | 84uD33cYvZ6hM5ufbt19svRV46LRvMJ1rLQEGeBkCPQ9DgUnZUgoNg99Apki3WoCSJAcEMSDkdBF5fNbHrdXq45wGLSHiMN | 1675431325 |
 | 0.000824864166 | Getmonero.org Redesign Implementation | 861F3Czb9xuLAQMHoSuMTG5pxgT9paHQti3DA6XM8q6wRBKgpUgucs8AGz4oGXARc5TYQEM9gsiko51RnduPzDKe59fREHM | 824864166 |
-| 0.000699590112 | j-berman part-time development (3 months) | 82coRSP27Vcdbm8dBFyXuN3pQoftxvPf2cqnjoyFfqbgZZS1H73zGYeSkTZPqK6E7NimmzAi9LNVeUjm8nALwXJM3MSwucx | 699590112 |
 | 0.000452643275 | BTCPay Server Monero Plugin | 83Lb4KKaz7dN5F3zSWZGbJZmEsHNQEC1rJt4ZHXWCaHmgW3QqznXTssQrGai76uWwvS7Pw5SG12FDJRxuZs9g4CNNUZJyzi | 452643275 |
 | 0.00008139837 | selsta full-time monero development (3 months) (22) | 843BdyFgkQ1AN3UQVWJztV8wiKJQfJjLWBFaH8LjRsRgXCs1eRs1sB8BCMQGvV4PEqDGM4gXaRCyeKE2ZHu8EieP7Yh8swj | 81398370 |
